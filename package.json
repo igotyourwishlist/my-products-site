@@ -1,0 +1,12 @@
+{
+  "name": "my-products-site",
+  "version": "1.0.0",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "basic-auth": "^2.0.1",
+    "express": "^4.18.2"
+  }
+}
